@@ -1,33 +1,36 @@
 class Omniline < Formula
   desc "Unified Rust statusline for Claude Code, Antigravity (agy), Gemini CLI, and Codex CLI"
   homepage "https://github.com/abuhamza/omniline"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/abuhamza/omniline/releases/download/v0.2.1/omniline-v0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "e519f5a34d9af296172ae6ffaa3718f2967e3611b0ee53c5ddc87cc873e921e2"
+      url "https://github.com/abuhamza/omniline/releases/download/v0.3.0/omniline-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "2b276886a4d041ae1606c55505bd1ab205d9d4a0284afaf70d1750348c0fc7c5"
     end
     on_intel do
-      url "https://github.com/abuhamza/omniline/releases/download/v0.2.1/omniline-v0.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "a90da704456878a60331f5f6b98ba8492beb9d22c52510a5602bfde5b631ae8d"
+      url "https://github.com/abuhamza/omniline/releases/download/v0.3.0/omniline-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "86ecfa907e6edc0a116c6252bdc26cb97a255b55ead36237a37028b9edba93ed"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/abuhamza/omniline/releases/download/v0.2.1/omniline-v0.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cd126a6999757e1045e4432a4b4d5963722ea64b003e6dcddf29cb40136ae589"
+      url "https://github.com/abuhamza/omniline/releases/download/v0.3.0/omniline-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fe8ca37feac284c63ed528e32ae24832ab0b4bca8a1ebff0bbb3d00dea4e6b6f"
     end
     on_intel do
-      url "https://github.com/abuhamza/omniline/releases/download/v0.2.1/omniline-v0.2.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a9505d893ac19d1f55795c5e5e70b6d8372e3be15d767904d38b60ea14c5acb8"
+      url "https://github.com/abuhamza/omniline/releases/download/v0.3.0/omniline-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8d8fdefb5956cab3ae2d2b41aa9abc3ea9f169d72af631496c01eb321af674eb"
     end
   end
 
   def install
     bin.install "omniline"
+    bash_completion.install "completions/omniline"
+    zsh_completion.install "completions/_omniline"
+    fish_completion.install "completions/omniline.fish"
   end
 
   test do
