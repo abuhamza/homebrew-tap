@@ -1,28 +1,28 @@
 class Omniline < Formula
   desc "Unified Rust statusline for Claude Code, Antigravity (agy), Gemini CLI, and Codex CLI"
   homepage "https://github.com/abuhamza/omniline"
-  version "0.8.0"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/abuhamza/omniline/releases/download/v0.8.0/omniline-v0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9c99b141c223db2966355464d92d789a8a9c8c615c9d9a5a01d08e7de3279bc6"
+      url "https://github.com/abuhamza/omniline/releases/download/v0.9.0/omniline-v0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8c6ff0479639084be20d7e63b2ec00194580b0e2e36e026e672ceb2028941b60"
     end
     on_intel do
-      url "https://github.com/abuhamza/omniline/releases/download/v0.8.0/omniline-v0.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f70c1d36333d535b98c3715b1a8e321f9d8acb0971a05de848ac041f5e11746a"
+      url "https://github.com/abuhamza/omniline/releases/download/v0.9.0/omniline-v0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "77d7b4bdcedba29572918fda7e8738ea2227d115d7cac2aeb284acf15f4ccf4c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/abuhamza/omniline/releases/download/v0.8.0/omniline-v0.8.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "988db3b088e4acf19741da1408812fd3f1153c60cafd1190ec3a7a812e7f6dad"
+      url "https://github.com/abuhamza/omniline/releases/download/v0.9.0/omniline-v0.9.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "eb09efec41a0a369c6c7211d332d0378b27cfd9473579c36c6b9b56f58b957ab"
     end
     on_intel do
-      url "https://github.com/abuhamza/omniline/releases/download/v0.8.0/omniline-v0.8.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "79c9e2b449347e620c8c1e004ed585904810b9c871e1cab7e3a819ab88835714"
+      url "https://github.com/abuhamza/omniline/releases/download/v0.9.0/omniline-v0.9.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f7dfd106e97a8f551560fe2edb7bf2c23c8bb75040bd30bee0fa4347faafdba4"
     end
   end
 
